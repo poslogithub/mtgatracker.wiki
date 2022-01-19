@@ -1,0 +1,1 @@
+`pyinstaller.exe --clean --noconfirm mtgatracker_backend.spec`
