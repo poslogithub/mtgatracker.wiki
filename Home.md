@@ -8,3 +8,14 @@
 
 * `parsers.parse_mulligan_req_message(message, timestamp=None)`
 * `parsers.parse_game_state_message(message, timestamp=None)`
+
+# バージョン管理
+
+* 1.0.0
+  * 新規作成
+* 1.0.1
+  * requestsのインポートをやめたりとか色々
+* 1.1.0
+  * MTGA.exe起動確認テキスト修正とか色々
+* 1.2.0
+  * ゆかりねっとコネクター Neo対応
