@@ -23,9 +23,21 @@ instance_idに一致するcardがself.all_zoneに見つからなければ、mess
   * ZoneType_Limbo
 
 ZoneType_Limboは、ゲーム中のオブジェクトが最後に行きつく領域。<br />
-例えば戦場のクリーチャーをブリンクさせた場合、ブリンク後のクリーチャーは別のオブジェクトとなるが、<br />
+例えば戦場のクリーチャーをブリンクさせた場合、ブリンク後のクリーチャーは別のオブジェクトとなる。<br />
 ブリンク前のクリーチャーというオブジェクトは戦場にも追放領域にも無いが、最後の情報を参照するためにどこかに情報が残っている必要がある。<br />
 そのためのZoneがZoneType_Limbo。ルール上は存在しない、mtgatrackerのための概念。<br />
+
+というわけでログチェック。
+
+* ZoneType_Command
+* ZoneType_Pending
+* ZoneType_Revealed
+* ZoneType_Sideboard
+* ZoneType_Suppressed
+
+んんんんんんんんん<br />
+ZoneType_PendingとZoneType_Suppressedって何よ？？？？？？
+PrivateかSharedかの区分けもせんと...
 
 # WebSocketで送信するメッセージ作成の流れ
 
