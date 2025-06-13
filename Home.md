@@ -1,3 +1,13 @@
+# FIN実装に伴い動きが悪くなったので修正中のメモ
+
+game.pyのPlayer.put_instance_id_in_zone()のcurrent_zone.transfer_card_to(card, zone)行でエラーが出るようになった。
+これは、current_zoneがset.pyで定義されているPoolインスタンスではなく、ただのdictであるために発生する。
+current_zoneはself.get_location_of_instance(instance_id, messages_zones)で取得しており、
+instance_idに一致するcardがself.all_zoneに見つからなければ、messages_zoneリストの各dictのobjectInstanceIdsリストから一致するIDを探す。
+見つかった場合、IDが見つかったdictをそのままcurrent_zoneとして返す。
+当然current_zoneは単なるdictなので、前述のエラーが発生する。
+むしろ何で今まで動いてたんですかね？
+
 # WebSocketで送信するメッセージ作成の流れ
 
 * `parsers.build_event_texts_from_iid_or_grpid(iid, game, grpid=None)`
