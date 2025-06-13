@@ -5,7 +5,7 @@ game.pyのPlayer.put_instance_id_in_zone()のcurrent_zone.transfer_card_to(card,
 current_zoneはself.get_location_of_instance(instance_id, messages_zones)で取得しており、<br />
 instance_idに一致するcardがself.all_zoneに見つからなければ、messages_zoneリストの各dictのobjectInstanceIdsリストから一致するIDを探す。<br />
 見つかった場合、IDが見つかったdictをそのままcurrent_zoneとして返す。<br />
-当然current_zoneは単なるdictなので、前述のエラーが発生する。<br />
+この場合、当然current_zoneは単なるdictなので、前述のエラーが発生する。<br />
 むしろ何で今まで動いてたんですかね？<br />
 
 # WebSocketで送信するメッセージ作成の流れ
