@@ -8,6 +8,25 @@ instance_idに一致するcardがself.all_zoneに見つからなければ、mess
 この場合、当然current_zoneは単なるdictなので、前述のエラーが発生する。<br />
 むしろ何で今まで動いてたんですかね？<br />
 
+## 仮説①: 新しくzoneが追加されたことで、今までは参照されていなかったmessages_zonesが参照されるようになった
+
+既存のzoneは以下。
+
+* Private Zone
+  * ZoneType_Library
+  * ZoneType_Hand
+  * ZoneType_Graveyard
+* Shared Zone
+  * ZoneType_Stack
+  * ZoneType_Battlefield
+  * ZoneType_Exile
+  * ZoneType_Limbo
+
+ZoneType_Limboは、ゲーム中のオブジェクトが最後に行きつく領域。<br />
+例えば戦場のクリーチャーをブリンクさせた場合、ブリンク後のクリーチャーは別のオブジェクトとなるが、<br />
+ブリンク前のクリーチャーというオブジェクトは戦場にも追放領域にも無いが、最後の情報を参照するためにどこかに情報が残っている必要がある。<br />
+そのためのZoneがZoneType_Limbo。ルール上は存在しない、mtgatrackerのための概念。<br />
+
 # WebSocketで送信するメッセージ作成の流れ
 
 * `parsers.build_event_texts_from_iid_or_grpid(iid, game, grpid=None)`
