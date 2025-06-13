@@ -39,6 +39,12 @@ ZoneType_Limboは、ゲーム中のオブジェクトが最後に行きつく領
 ZoneType_PendingとZoneType_Suppressedって何よ？？？？？？
 PrivateかSharedかの区分けもせんと...
 
+## zoneを増やしたよ
+
+別のエラーが発生するようになった。<br />
+message_zonesにはobjectInstanceIdsリストしかないのにCard型を返そうとしているのだから、それはそう。<br />
+util.pyで定義されているid_to_card()を使えばCard型を返せないか？<br />
+
 # WebSocketで送信するメッセージ作成の流れ
 
 * `parsers.build_event_texts_from_iid_or_grpid(iid, game, grpid=None)`
