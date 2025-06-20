@@ -3,6 +3,7 @@
   * GREMessageType_DieRollResultsResp
   * GREMessageType_GameStateMessage
   * GREMessageType_SetSettingsResp
+  * GREMessageType_PromptReq
 * GameStateType
   * GameStateType_Full
   * GameStateType_Diff
@@ -10,6 +11,11 @@
   * GameObjectType_Card
 * AnnotationType
   * AnnotationType_NewTurnStarted
+
+
+***
+
+
 * ActionType
   * ActionType_Cast
   * ActionType_Play
@@ -27,3 +33,7 @@
   * ClientToMatchServiceMessageType_ClientToGREMessage
 * ControllerType
   * ControllerType_Player
+* ParameterType
+  * ParameterType_Reference
+* ReferenceType_PlayerSeatId
+  * ReferenceType_PlayerSeatId
