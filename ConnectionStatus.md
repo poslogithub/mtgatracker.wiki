@@ -1,1 +1,0 @@
-* ConnectionStatus_Success
