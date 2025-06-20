@@ -2,9 +2,21 @@
   * GREMessageType_ConnectResp
   * GREMessageType_DieRollResultsResp
   * GREMessageType_GameStateMessage
+  * GREMessageType_SetSettingsResp
 * GameStateType
   * GameStateType_Full
+  * GameStateType_Diff
 * GameType
   * GameType_Duel
 * TimerType
   * TimerType_Inactivity
+* ClientMessageType
+  * ClientMessageType_ChooseStartingPlayerResp
+  * ClientMessageType_SetSettingsReq
+  * ClientMessageType_UIMessage
+  * ClientMessageType_MulliganResp
+* clientToMatchServiceMessageType
+  * ClientToMatchServiceMessageType_ClientToGREUIMessage
+  * ClientToMatchServiceMessageType_ClientToGREMessage
+* ControllerType
+  * ControllerType_Player
