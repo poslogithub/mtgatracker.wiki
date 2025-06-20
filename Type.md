@@ -1,0 +1,10 @@
+* GREMessageType
+  * GREMessageType_ConnectResp
+  * GREMessageType_DieRollResultsResp
+  * GREMessageType_GameStateMessage
+* GameStateType
+  * GameStateType_Full
+* GameType
+  * GameType_Duel
+* TimerType
+  * TimerType_Inactivity
