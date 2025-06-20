@@ -6,6 +6,13 @@
 * GameStateType
   * GameStateType_Full
   * GameStateType_Diff
+* GameObjectType
+  * GameObjectType_Card
+* AnnotationType
+  * AnnotationType_NewTurnStarted
+* ActionType
+  * ActionType_Cast
+  * ActionType_Play
 * GameType
   * GameType_Duel
 * TimerType
