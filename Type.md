@@ -11,6 +11,7 @@
   * GameObjectType_Card
 * AnnotationType
   * AnnotationType_NewTurnStarted
+  * AnnotationType_PhaseOrStepModified
 
 
 ***
