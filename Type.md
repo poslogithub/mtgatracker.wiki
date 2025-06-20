@@ -12,6 +12,11 @@
 * AnnotationType
   * AnnotationType_NewTurnStarted
   * AnnotationType_PhaseOrStepModified
+  * AnnotationType_ObjectIdChanged
+  * AnnotationType_ZoneTransfer
+  * AnnotationType_UserActionTaken
+  * AnnotationType_EnteredZoneThisTurn
+  * AnnotationType_ColorProduction
 
 
 ***
