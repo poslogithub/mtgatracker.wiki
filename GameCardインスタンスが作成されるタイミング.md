@@ -13,3 +13,5 @@
     * current_zoneがNone＝新規に発番されたinstance_idならば、unknownであるGameCardインスタンスを作成し、zoneに追加する。
     * current_zoneがNoneでない＝既存のinstance_idであり、かつcurrent_zone != zoneならば、
       * current_zone.transfer_card_to(card, zone)
+* set.py
+  * Zone.transfer_card_to(card, zone)
