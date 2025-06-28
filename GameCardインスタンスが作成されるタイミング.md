@@ -15,3 +15,10 @@
       * current_zone.transfer_card_to(card, zone)
 * set.py
   * Zone.transfer_card_to(card, zone)
+    * cardがCardインスタンスでなければ、current_zoneからidがマッチするcardを探す。
+    * その後、current_zoneからcardを削除し、zoneにcardを追加する。
+  * Zone.match_game_id_to_card(instance_id, card_id)
+    * card.game_id == instance_id or instance_id in card.previous_iid ならば
+      * card.transform_to(card_id)
+* card.py
+  * GameCard.transform_to(self, card_id)
