@@ -1,6 +1,8 @@
 * parsers.py
-  * player.put_instance_id_in_zone(instance_id, owner, zone, message['zones'])
-  * zone.match_game_id_to_card(instance_id, card_id)
+  * gameObjectsキーがメッセージに含まれる場合
+    * player.put_instance_id_in_zone(instance_id, owner, zone, message['zones'])
+    * zone.match_game_id_to_card(instance_id, card_id)
+      * ここでのzoneは、gameObjectsキー内のzoneIdで指定されたzone
 * game.py
   * Player.put_instance_id_in_zone(self, instance_id, owner_id, zone, messages_zones=[])
     * card, current_zone = self.get_location_of_instance(instance_id, messages_zones)
@@ -22,3 +24,13 @@
       * card.transform_to(card_id)
 * card.py
   * GameCard.transform_to(self, card_id)
+    * cardを新しい内容に変更する（インスタンス自体が変わるわけではない）
+
+ここまで見ると分かるが、GameCardインスタンスが作成される場合は常にunknownであるGameCardインスタンスが作成され、<br />
+GameCard.transform_to()によって新しい内容に変更されることになる。<br />
+対戦相手のカードがunknownのままなのは、GameCard.transform_to()を通っていないか、正しく機能していないかのどちらか。<br />
+GameCard.transform_to()を通らない＝ card.game_id == instance_id or instance_id in card.previous_iid が成り立たないということになるが、<br />
+
+
+
+※Card.game_idはinstance_idと同じ<br />
