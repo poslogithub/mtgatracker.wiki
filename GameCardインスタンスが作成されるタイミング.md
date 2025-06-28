@@ -31,6 +31,19 @@ GameCard.transform_to()によって新しい内容に変更されることにな
 対戦相手のカードがunknownのままなのは、GameCard.transform_to()を通っていないか、正しく機能していないかのどちらか。<br />
 GameCard.transform_to()を通らない＝ card.game_id == instance_id or instance_id in card.previous_iid が成り立たないということになるが、<br />
 
-
-
 ※Card.game_idはinstance_idと同じ<br />
+
+### Messageの処理順
+
+1. turnInfo
+1. gameInfo
+1. annotations
+   * AnnotationType_ObjectIdChanged
+   * AnnotationType_TargetSpec
+   * AnnotationType_ResolutionComplete
+1. gameObjects
+1. zones
+1. GameStateType_Diff ※ライフ管理
+1. annotations ※2回目
+   * AnnotationType_ZoneTransfer
+   * AnnotationType_TokenCreated
