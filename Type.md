@@ -4,6 +4,7 @@
   * GREMessageType_GameStateMessage
   * GREMessageType_SetSettingsResp
   * GREMessageType_PromptReq
+  * GREMessageType_MulliganReq
 * GameStateType
   * GameStateType_Full
   * GameStateType_Diff
